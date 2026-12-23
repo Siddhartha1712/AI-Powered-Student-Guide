@@ -102,9 +102,3 @@ Contributions are welcome! If you'd like to contribute, please follow these step
 
 ---
 
-## Contact
-
-For questions, suggestions, or feedback, please contact:
-- **Your Name**
-- Email: its.trashi.17@gamil.com
-
